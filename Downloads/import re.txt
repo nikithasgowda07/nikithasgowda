@@ -1,0 +1,9 @@
+import re
+reviews_text="""
+**Product:**Steller Laptop **Rating:** 5 stars **Review:** Blazing fast and lightweight. Perfect for work!
+**Reviwe of** Budget Tablet **(3/5 stars):** Good value for money, screen is decent.
+**Product Name: Premium Smartwatch. Review:** Sleek desing and feature-rich. No rating given.
+**Priduct:** Ergonomic Keyboard **Rating:4 Stars** Review Text: Comfortable to type on for long hours.
+"""
+review_list= []
+for revie    
